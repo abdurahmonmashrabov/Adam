@@ -1,0 +1,41 @@
+@font-face {
+  font-display: swap; 
+  font-family: 'Red Hat Display';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/red-hat-display-v21-latin-regular.woff2') format('woff2'); 
+}
+@font-face {
+  font-display: swap; 
+  font-family: 'Red Hat Display';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/red-hat-display-v21-latin-500.woff2') format('woff2'); 
+}
+@font-face {
+  font-display: swap; 
+  font-family: 'Red Hat Display';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/red-hat-display-v21-latin-700.woff2') format('woff2'); 
+}
+
+*{
+    padding: 0 5px;
+    margin: 0;
+    list-style: none;
+    text-decoration:none ;
+}
+body{
+    font-family: 'Red Hat Display',sans-serif;
+}
+.containers{
+    max-width: 1110px;
+    margin: 0 auto;
+}   
+.port-section{
+  background-color: color-mix(in srgb, color-mix(in srgb, #BB85FFB2 70%, #FFB1DEB2 70%), transparent 70%);
+  padding: 40px 20px;
+  border-radius: 40px;
+
+}
